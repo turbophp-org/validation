@@ -1,0 +1,37 @@
+{
+  "name": "turbophp-org/validation",
+  "description": "TurboPHP 框架数据验证库，提供统一验证接口、丰富规则支持及自定义扩展，确保数据安全与完整性。",
+  "license": "Apache-2.0",
+  "keywords": [
+    "php",
+    "turbophp",
+    "framework",
+    "validation",
+    "validator",
+    "rule",
+    "data"
+  ],
+  "homepage": "https://turbophp.org",
+  "support": {
+    "issues": "https://github.com/turbophp-org/validation/issues",
+    "source": "https://github.com/turbophp-org/validation",
+    "docs": "https://turbophp.org/docs",
+    "pull-request": "https://github.com/turbophp-org/validation/pulls"
+  },
+  "require": {
+    "php": ">=8.1"
+  },
+  "autoload": {
+    "psr-4": {
+      "TurboPHP\\Validation\\": "src/"
+    }
+  },
+  "config": {
+    "sort-packages": true
+  },
+  "extra": {
+    "branch-alias": {
+      "dev-main": "1.0-dev"
+    }
+  }
+}
